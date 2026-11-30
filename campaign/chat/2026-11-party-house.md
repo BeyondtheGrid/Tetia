@@ -252,3 +252,25 @@ Kieran stands against a wall, listening to the music and conversation.
 He scans the decorations and the faces. He smiles and watches as people eat and enjoy their evening. He thinks of his friends in the High Forest as the melody plays out. It's a song he'd heard before. His mind wanders to home, far off in a distant world, and he wonders how his family is.
 
 The smell of sweet pastries snap him out of his revelry and he looks around for the source.
+48. Tetia MercuryAPP — 11/25/26, 8:56 AM
+Before she sits, Tetia smooths her skirts beneath her, a habit older than any tavern bench, and settles at the end of the table, upright and knees together, as though awaiting an audience rather than bread. When the water reaches them she sets a cup aside for Pip and another before Kai ahead of her own, as courtesy taught her, and only after the second cup leaves her fingers does she wonder whether it is done that way here; beneath the table her toes turn inward. Her journal comes out from under her cloak, and in small, careful Elvish letters she writes the name of the Wayside Inn, with three slanted strokes in a row beneath it. As she writes, her eyes lift now and then to the faces about the room, which tell her far less than words do, and to the door each time it opens.
+
+"Forgive me," she says to Kai, with her gaze on her page more than on him and her voice kept beneath the room's, "but you were here before us. Did you hear more of this Wayside Inn than I did?"
+49. Dungeon MasterAPP — 11/26/26, 5:57 AM
+The locals near the bar continued speaking in hushed voices. “I'm telling you, those weren't ordinary brigands,” one insisted. “Cultists, with those three lightning bolts marked on them.”
+
+“Aye, and the children were lucky someone got there in time,” another replied. “Could've ended far worse.”
+
+The first man glanced around before lowering his voice further. “Still don't reckon that's the last we'll hear of it.”
+
+Their conversation faded beneath the music and general tavern noise.
+50. Pippa 'Pip' MorgrinAPP — 11/26/26, 6:12 AM
+Pippa's usual cheerful sparkle seems a little muted as her eyebrows lift with concern. Turning toward Kai, she leans in slightly, keeping her voice as low as possible and her speech quick. "More specifically, have your ears caught anything more than whispers of cultists, children caught in the fray, three lightning bolts marching in a row, and someone riding in to quiet the trouble, though perhaps not quite laying it to rest?" Her expression remains troubled as she awaits his reply.
+51. Dungeon MasterAPP — Yesterday at 5:10 AM
+Pippa waits for Kai's reply
+52. Kai VancroftAPP — 5:23 PM
+Kai pulls himself back to reality from spinning inside his own thoughts. Memories of Talos and all the trouble they had already caused. Kai notices Tetia and Pip looking at him, "Apologies ladies. All the Wayside Inn chatter got me lost in a memory."
+
+Kai finally processed what they both asked. "No facts beyond what Pip said. A lot of fear and concern, to be sure."
+
+Kai takes a long draw from his drink. "Think it is worth a visit to the Wayside Inn?"**
