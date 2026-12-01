@@ -274,3 +274,32 @@ Kai pulls himself back to reality from spinning inside his own thoughts. Memorie
 Kai finally processed what they both asked. "No facts beyond what Pip said. A lot of fear and concern, to be sure."
 
 Kai takes a long draw from his drink. "Think it is worth a visit to the Wayside Inn?"**
+53. Tetia MercuryAPP — Yesterday at 7:07 PM
+At Kai's question Tetia's pen stops above the page, and she turns her head to him; the hearth's glow behind her catches the thin tips of her ears and shows rose through them, like light through a petal. "I wonder whether this is the very matter the Council would ask of us," she says, with a breath's pause before the last word, as though she is not certain she may count herself in it. "Their letter spoke of matters along the coast, and no more than that. It would be well to learn whether the two are one and the same."
+
+Beneath the three strokes she sets down the Council's name in the same small hand, and from the inn's name down to the Council's she draws a fine line, broken at its middle, since she cannot yet say the two belong together.
+
+"But whatever the Council wants," she adds, the tip of her pen coming to rest in the gap, "I think it worth a visit."
+54. Pippa 'Pip' MorgrinAPP — Yesterday at 7:22 PM
+Pippa nods, looking between Kai and Tetia. "I do think the Wayside Inn is worth a visit, but Tetia makes a fair point. If the Council's business and all this troubling chatter are part of the same tale, we may learn a few important verses there." Her smile turns thoughtful as she gives a little nod. "At the very least, we could find out whether the Council knows more about what's happening at the inn than the tavern grumblings have let on." She taps the tip of her nose, a playful glint returning to her eyes. "I say we pay the Council a visit first, see what they know, and then follow the trail to the Wayside Inn. No sense in skipping to the chorus before we've heard the opening!"
+55. Kai VancroftAPP — Yesterday at 8:31 PM
+Kai nods and finishes his drink. 
+
+"I hope that one day soon this town will have more cheerful things to talk about. Light hearted local gossip. Being able to relax with a good drink, good food, good company, and good entertainment." He pauses. "I am happy to help them get there."
+56. Dungeon MasterAPP — 4:22 PM
+The barkeeper passed nearby, collecting an empty plate. "If you ask me, we'd all welcome a little less trouble along the coast," he remarked, having caught the tail end of their conversation. "Town's had more than its share lately."
+
+He carried the plate away without elaborating.
+
+With their shopping finished and refreshments enjoyed, the party had little reason to delay. The Council of Leilon was expecting them at Town Hall, and whatever awaited them there would surely shed more light on the troubles along the coast.
+57. Pippa 'Pip' MorgrinAPP — 5:26 PM
+As Pippa skips her way along, heading in the general direction of Town Hall, she occasionally breaks into a little hop or twirl, her fingers dancing merrily over her flute. The tune she plays is bright, lively, and brimming with the sort of infectious optimism that makes even the most ordinary journey feel like the beginning of something grand. There's a distinctly High Hopes quality to it, with Pippa silently singing along in her head as her fingers dance over the notes. 
+Had to have high, high hopes for a living, 
+shooting for the stars when I couldn't make a killing. 
+Didn't have a dime but I always had a vision.
+Had to have high, high hopes…
+She glances between Kai and Tetia and with a playful final note, she weaves a little magic into the melody, granting each of them a measure of Bardic Inspiration.
+58. Kai VancroftAPP — 7:31 PM
+Kai finds himself swaying to the music. "Very catchy. You really have something there, Pip." He feels the bardic inspiration tingle in his fingertips.
+
+Town Hall awaits.
