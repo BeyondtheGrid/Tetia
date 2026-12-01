@@ -303,3 +303,9 @@ She glances between Kai and Tetia and with a playful final note, she weaves a li
 Kai finds himself swaying to the music. "Very catchy. You really have something there, Pip." He feels the bardic inspiration tingle in his fingertips.
 
 Town Hall awaits.
+Tetia:
+Without her leave, Tetia's small, precise steps fall into time with Pip's tune, and with the last bright note she feels its magic settle in her, light and quick, kept for later. The solemn face she so often wears betrays her: a smile she never chose breaks across it, and her fingers rise at once to cover it, but above them it has already reached her eyes.
+
+_So far from home,_ she thinks, her glance going from Pip to Kai, _and not alone in it; Earthmother, I thank you._
+
+As they go she sets herself in order, coaxing a stray wisp back beneath a lilac-flowered pin, straightening her high collar until its blue gem sits true at her throat, and settling her cloak to fall straight from her shoulders. It is not vanity: before the Council she will be an emissary first, and whatever it sees of her, it will take for the court that sent her.
