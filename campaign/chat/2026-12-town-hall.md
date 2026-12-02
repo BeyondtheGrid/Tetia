@@ -44,3 +44,32 @@ Beyond the windows, the three great spirals continued their unnatural rotation. 
 
 Kai VancroftAPP — 9:35 PM
 Kai observes the three spirals with frustration. "They always feel one step ahead." He turns to face the group, "Time , it seems, is of the essence."
+
+Tetia:
+
+At the woman's last words the color leaves Tetia's face, and she half turns toward the door; time has always been a thing of seasons to her, and here what is left of it is counted in minutes.
+
+She steals a look at each of her companions in turn, quick and a little shy of being caught at it, as if to learn whether the same cold knot has settled low in them as in her.
+
+Then she turns back to the Council, for she will not show it her back before it has its due, and inclines her head, lower than the dip she gave before and briefer than court would allow; only when it is done does she step back from the table to go.
+
+DM: 
+
+The party had barely stepped outside Town Hall when a commotion drew their attention toward the northern end of the street. A small caravan was approaching, its progress slow and weary. The settlers the Council had feared missing were returning to Leilon—but they were in no condition to continue their journey. Their clothes were soaked through, their faces pale with exhaustion, and mud clung heavily to their boots and wagon wheels.
+
+One of the larger carts creaked along behind them, pulled by a single horse. The second horse was nowhere to be seen. As the caravan drew closer, one of the accompanying soldiers stepped forward to speak with the Council. **“We made it to within a mile of the Wayside Inn,” he reported, wiping rainwater from his face. “Then the weather turned on us. I've never seen anything like it. Driving rain, winds strong enough to push the carts sideways, and hailstones the size of apples. We could barely make any progress.”**
+
+He paused, glancing back toward the damaged caravan. **“Then one of the horses was struck by lightning. Killed outright. We had no choice but to turn back.”** The soldier shook his head, still seeming unsettled by the experience. **“And here's the strangest part. We retreated only a few hundred yards down the High Road toward Leilon, and suddenly the weather was perfectly calm again. Not a drop of rain. Not even a breeze.”**
+
+One of the settlers nodded grimly. **“We decided there was no sense risking our lives for a load of supplies. We turned back.”**
+
+The soldier continued, **“The other guard agreed to remain behind and keep watch on the situation. He's still out there, a short distance from where we turned back. He wanted to keep an eye on the road and see if anything changed.”**
+
+-
+The council members exchanged troubled looks. The settlers had returned safely, but their account confirmed that the strange storm was no ordinary weather. The Council's representative turned toward the adventurers. **“You see now why we are concerned. Whatever is happening near that inn is powerful enough to kill a horse and stop an entire caravan. And one of our soldiers is still out there alone.”**
+
+He looked toward the northern road. **“We need you to investigate. Find the remaining soldier, determine what is happening at the Wayside Inn, and put an end to this unnatural storm if you can.”** 
+
+The northern sky remained dark with its three twisting spirals, while Leilon itself sat beneath clear, peaceful sunshine.
+
+The danger was no longer just a strange sight on the horizon. It had reached the road.
