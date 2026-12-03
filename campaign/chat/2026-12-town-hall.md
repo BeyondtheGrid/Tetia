@@ -73,3 +73,26 @@ He looked toward the northern road. **“We need you to investigate. Find the re
 The northern sky remained dark with its three twisting spirals, while Leilon itself sat beneath clear, peaceful sunshine.
 
 The danger was no longer just a strange sight on the horizon. It had reached the road.
+
+Tetia MercuryAPP — 10:46 AM
+Tetia's lashes lower at word of the horse struck dead, and her gaze goes to the empty traces beside the one horse left; when the soldier tells of the sudden calm, her fingers find the edge of her cloak and hold it. A storm with an edge to it, like a thing kept within walls.
+
+Once the councilor has done, she goes to the soldier, stopping an arm's length from him, and her voice comes soft, its end nearly lost: "You are wet through, sir. This may help, a little..."
+
+She breathes once into her cupped palms, as one warms cold hands in winter, then draws them slowly down through the air before him as though settling a shawl about his shoulders; where they pass, the soaked cloth sends up a faint steam into the sunlight, warm through as if it had hung all night by a fire, and the mud and the wet slip from his boots. Then, unsure whether she has overstepped, she turns to the nearest of the settlers.
+
+Pippa 'Pip' MorgrinAPP — 11:16 AM
+She watches as the soldier's clothes steam dry, and an appreciative smile tugs at her lips. "A rather lovely touch," she says as her attention returns to the soldier, “Before we go charging off toward that rather unpleasant weather, might I just pick your brain a bit? Did you notice anything else along the way? Anyone about, anything strange, or anything that simply didn't sit right with you?" With furrowed brows she tilts her head slightly, then asks, more quietly, "And perhaps most importantly, did you happen to notice any sign of children near the inn or along the road?”
+
+Dungeon MasterAPP — 4:19 PM
+The soldier's expression softened as Tetia approached. He watched with some surprise as the warmth passed through the air around him, the rainwater steaming away from his uniform and the mud loosening from his boots. “Well, I'll be…” He looked down at himself, then back at Tetia. “Thank you, miss. That's a kindness I won't forget. Much better than standing around in wet clothes all morning.”
+
+To Pippa he answers “No, I'm afraid not. Didn't see any children along the road or near the inn. Truthfully, we didn't get close enough to see much of the place once that storm hit.”
+
+He glanced north, his expression growing serious again. “The rain was so heavy we could barely see a few yards ahead. The wind was worse. It felt like the whole sky was trying to drive us back. And those hailstones…” He shook his head. “I've never seen anything like it.” After a moment, he added, “The other guard is still out there. He stayed behind to watch the road, just a few hundred yards beyond where we turned back. If you're heading north, you'll likely find him before you reach the storm.”
+
+The soldier looked from Pippa to Tetia. “I wish I could tell you more, but we never made it to the inn. Whatever's happening up there, I wouldn't approach it carelessly.” 
+
+Behind him, the settlers began unloading what little they had brought back, while the surviving horse shifted uneasily in its harness. 
+
+The road north lay open before the party. Somewhere ahead, one soldier remained on watch—and beyond him, the unnatural storm waited.
