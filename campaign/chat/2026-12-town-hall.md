@@ -96,3 +96,22 @@ The soldier looked from Pippa to Tetia. “I wish I could tell you more, but we 
 Behind him, the settlers began unloading what little they had brought back, while the surviving horse shifted uneasily in its harness. 
 
 The road north lay open before the party. Somewhere ahead, one soldier remained on watch—and beyond him, the unnatural storm waited.
+
+Tetia MercuryAPP — 12/2/26, 10:41 PM
+At his thanks Tetia's gaze drops and lifts again, and her answer, when it comes, is gentle: "It was very little, sir, but I am glad I could do even that much."
+
+Her eyes fall to her own hands, turned palm up before her: long-fingered and soft-palmed, hands that have known pen and page and little else, the faint blue of her veins showing at the wrist beside her gold cuff. Wet cloth and a chill I can mend; but lightning that fells a horse outright? Of all I have studied, and all the Earthmother grants me, what is there that could stand against a sky?
+
+Though the sun lies warm on her shoulders, gooseflesh rises along her slender forearms, and she lets her hands withdraw into the shelter of her wide sleeves.
+
+Dungeon MasterAPP — 6:21 AM
+Tetia's hands lingered palm-up for a moment before she drew them into the shelter of her sleeves. The warmth of the morning sun did little to quiet the unease stirring beneath her composed expression.
+
+The soldier, still grateful for her kindness, gave her a respectful nod. “You did more than enough, miss. A little warmth goes a long way after a morning like that.” He turned back toward the settlers, leaving Tetia with her thoughts.
+
+Ahead lay a storm that seemed to obey no natural law. The three lightning-shaped spirals remained visible to the north.
+
+Whatever waited near the Wayside Inn, it was beyond anything the settlers had encountered.
+
+Pippa 'Pip' MorgrinAPP — 6:38 AM
+As she adjusts one of her pack straps, Pippa glances briefly toward the strange lightning spirals to the north before turning back to her companions. "That storm doesn't look inclined to wait for us," she says with a slight frown. "I'm ready to be on our way. Do we all have everything we need before we set off for the inn? Supplies, provisions, or some last-minute necessities? Better to make any preparations before we go walking straight into our next verse."
