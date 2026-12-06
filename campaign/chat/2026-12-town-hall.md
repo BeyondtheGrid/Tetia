@@ -115,3 +115,17 @@ Whatever waited near the Wayside Inn, it was beyond anything the settlers had en
 
 Pippa 'Pip' MorgrinAPP — 6:38 AM
 As she adjusts one of her pack straps, Pippa glances briefly toward the strange lightning spirals to the north before turning back to her companions. "That storm doesn't look inclined to wait for us," she says with a slight frown. "I'm ready to be on our way. Do we all have everything we need before we set off for the inn? Supplies, provisions, or some last-minute necessities? Better to make any preparations before we go walking straight into our next verse."
+
+Tetia MercuryAPP — Yesterday at 10:32 AM
+Tetia's eyes go first to Pip, then on to the others, and though her lips keep their soft stillness, her gaze holds a doubt she does not yet voice: whether anything she has learned will serve them against such a thing. To one who keeps the Earthmother's Balance, that storm is not only fierce but wrong, like a false note in a hymn known since childhood, and one hand slips from her sleeve to rest on the amulet at her collar.
+
+She does not let the thought linger: "We ought not leave the guard alone out there longer than we must," she says, her voice soft but steadier than her eyes, "for his own safety, and for whatever more he may tell us."
+
+To Pip, with a small nod: "I have all I need, I believe," and then, more quietly, "though whether any of it answers to what turned them back on that road, I cannot say."
+
+Dungeon MasterAPP — 5:33 AM
+The soldier who had spoken with them overheard the exchange and pointed toward the northern road. “Follow the High Road. You should find him a short distance beyond where we turned back. He'll be watching the approach to the inn.”
+
+He paused, looking toward the strange clouds. “I'd advise you to keep your eyes open. The weather changed so suddenly that I wouldn't trust the road ahead to remain as it is.”
+
+The surviving settlers continued toward town, leading their exhausted horse and damaged cart. The road north was quieter now, and the contrast between the sunshine over Leilon and the dark spirals in the distance was almost unnatural.
