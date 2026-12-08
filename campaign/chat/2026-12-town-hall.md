@@ -129,3 +129,23 @@ The soldier who had spoken with them overheard the exchange and pointed toward t
 He paused, looking toward the strange clouds. “I'd advise you to keep your eyes open. The weather changed so suddenly that I wouldn't trust the road ahead to remain as it is.”
 
 The surviving settlers continued toward town, leading their exhausted horse and damaged cart. The road north was quieter now, and the contrast between the sunshine over Leilon and the dark spirals in the distance was almost unnatural.
+
+Tetia MercuryAPP — 12/5/26, 8:31 PM
+For a time Tetia says nothing, her gaze on the dark spirals to the north, while her hands, as if they had decided for her, draw the long fall of her silver hair over one shoulder and begin to plait it against the wind to come; it is too fine to hold well, and strands slip loose almost as fast as she works them in.
+
+When she speaks at last, a swallow shows first in the long line of her throat, and her words go more to the half-made braid than to anyone: "I have never stood in a storm such as this, nor read of one, and what I read of this coast has not always proved true. Still, weather does not stop at an edge of its own accord; something holds it there, a place, a made thing or a will, and if that hold is broken, the sky ought to go its own way again."
+
+Her gray-hazel eyes leave the braid and find their faces, and her voice drops at the asking, as though it might be refused: "If the rain is as blind as he says, keep within twenty paces of me, if you will; even where we cannot see one another, I can still reach your minds."
+
+Dungeon MasterAPP — 12/6/26, 5:33 AM
+The party prepares the go towards the storm.
+
+Pippa 'Pip' MorgrinAPP — 12/6/26, 6:31 AM
+Pippa looks to Tetia and gives her a reassuring smile. "Twenty paces it is.” She glances toward the strange spirals on the horizon, her smile softening with concern. "I rather like the idea of having someone who can reach our minds if that strange storm decides to make a muddle of our eyes." She shifts her pack a bit and turns toward the northern road. "Come then, let's see what our little patch of sunshine can uncover before that storm has its say."
+
+Kai VancroftAPP — 12/6/26, 2:42 PM
+Kai adjusts his gear and looks ahead with curiosity. "Into the eye of the storm, as they say."
+
+---
+
+The party leaves Leilon for the High Road north: continued in `2026-12-high-road-storm.md`.
